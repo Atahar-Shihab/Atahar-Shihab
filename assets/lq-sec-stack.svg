@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#062a36"/><stop offset=".6" stop-color="#04161f"/><stop offset="1" stop-color="#03121a"/></linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0fbff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <clipPath id="c"><rect x="1" y="1" width="998" height="94" rx="18"/></clipPath>
+  <filter id="r" x="-5%" y="-40%" width="110%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.09" numOctaves="1" seed="4" result="n"><animate attributeName="baseFrequency" dur="8s" repeatCount="indefinite" values="0.02 0.09;0.03 0.13;0.02 0.09"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter>
+</defs>
+<rect x="1" y="1" width="998" height="94" rx="18" fill="url(#bg)" stroke="#0e4553"/>
+<g clip-path="url(#c)">
+  <path d="M-120 80 q30 -4 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="1.5"><animateTransform attributeName="transform" type="translate" from="0 0" to="-120 0" dur="5s" repeatCount="indefinite"/></path>
+  <path d="M-240 85 q20 -3 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#67e8f9" stroke-opacity=".22" stroke-width="1.2"><animateTransform attributeName="transform" type="translate" from="-80 0" to="0 0" dur="4s" repeatCount="indefinite"/></path>
+</g>
+<text x="40" y="53" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="600" fill="#22d3ee" letter-spacing="1">04</text>
+<text x="78" y="56" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="url(#t)" filter="url(#r)" letter-spacing="-.3">Tech stack</text>
+<text x="960" y="53" text-anchor="end" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#7dd3fc" letter-spacing="3">WHAT I BUILD WITH</text>
+</svg>

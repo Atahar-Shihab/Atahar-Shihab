@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062a36"/><stop offset=".55" stop-color="#04161f"/><stop offset="1" stop-color="#020a0e"/></linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0fbff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#0e7490" stop-opacity=".15"/></linearGradient>
+  <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e0fbff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect x="1" y="1" width="478" height="298" rx="18"/></clipPath>
+</defs>
+<rect x="1" y="1" width="478" height="298" rx="18" fill="url(#bg)" stroke="#0e4553"/>
+<g clip-path="url(#c)">
+  <path d="M-240 262 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 L720 322 L-240 322 Z" fill="url(#w)" fill-opacity=".55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-120 0" dur="8.0s" repeatCount="indefinite"/></path>
+  <path d="M-180 270 q22.5 -4 45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 t45 0 L720 330 L-180 330 Z" fill="#22d3ee" fill-opacity=".16"><animateTransform attributeName="transform" type="translate" from="-90 0" to="0 0" dur="6.0s" repeatCount="indefinite"/></path>
+  <rect x="-200" y="0" width="160" height="300" fill="url(#glint)" transform="skewX(-18)">
+    <animate attributeName="x" values="-260;-260;700" keyTimes="0;.7;1" dur="9s" begin="6.5s" repeatCount="indefinite"/></rect>
+</g>
+<text x="26" y="42" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#67e8f9" letter-spacing="2">ROBOTICS · IOT</text>
+<text x="454" y="42" text-anchor="end" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#7dd3fc" letter-spacing="2">REPO ↗</text>
+<text x="26" y="84" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#t)" letter-spacing="-.3">TrackAlert Vision</text>
+<text x="26" y="111" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="500" fill="#cfeef6">An indoor patrol robot that reports hazards</text>
+<circle cx="31" cy="140" r="2.6" fill="#22d3ee"/><text x="44" y="144.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#a9cbd6">Follows lines and avoids obstacles on its own</text><circle cx="31" cy="164" r="2.6" fill="#22d3ee"/><text x="44" y="168.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#a9cbd6">Senses motion, gas, smoke, flame and tilt</text><circle cx="31" cy="188" r="2.6" fill="#22d3ee"/><text x="44" y="192.5" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#a9cbd6">Sends ESP32-CAM photos to a Telegram bot</text>
+<rect x="26.0" y="210" width="42.1" height="24" rx="12" fill="#0a2f3b" stroke="#155e70"/><text x="47.0" y="226.5" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">C++</text><rect x="76.1" y="210" width="82.3" height="24" rx="12" fill="#0a2f3b" stroke="#155e70"/><text x="117.2" y="226.5" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">ESP32-CAM</text><rect x="166.4" y="210" width="102.4" height="24" rx="12" fill="#0a2f3b" stroke="#155e70"/><text x="217.6" y="226.5" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">Telegram API</text><rect x="276.8" y="210" width="68.9" height="24" rx="12" fill="#0a2f3b" stroke="#155e70"/><text x="311.2" y="226.5" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">MPU6050</text>
+</svg>

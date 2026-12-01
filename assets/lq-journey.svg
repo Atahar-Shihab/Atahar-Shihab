@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#062a36"/><stop offset="1" stop-color="#020a0e"/></linearGradient>
+  <linearGradient id="river" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity=".1"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="998" height="298" rx="20" fill="url(#bg)" stroke="#0e4553"/>
+<path d="M20 160 q80 -5 160 0 t160 0 t160 0 t160 0 t160 0 t160 0" fill="none" stroke="url(#river)" stroke-width="3" stroke-linecap="round"/>
+<path d="M20 160 q80 -5 160 0 t160 0 t160 0 t160 0 t160 0 t160 0" fill="none" stroke="#e0fbff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 18">
+  <animate attributeName="stroke-dashoffset" values="0;-40" dur="1.6s" repeatCount="indefinite"/></path>
+
+<line x1="100" y1="126" x2="100" y2="150" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="100" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.010;0.080;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.010;0.080;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="100" cy="160" r="7.5" fill="#03121a" stroke="#22d3ee" stroke-width="2.5"/><circle cx="100" cy="160" r="3" fill="#67e8f9"/>
+<text x="100" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">2022</text>
+<text x="100" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">Started CSE</text>
+<text x="100" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">BRAC University</text>
+<line x1="260" y1="170" x2="260" y2="194" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="260" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.156;0.226;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.156;0.226;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="260" cy="160" r="7.5" fill="#03121a" stroke="#22d3ee" stroke-width="2.5"/><circle cx="260" cy="160" r="3" fill="#67e8f9"/>
+<text x="260" y="212" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">2023</text>
+<text x="260" y="236" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">Duke of Edinburgh's Award</text>
+<text x="260" y="256" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">Bronze level</text>
+<line x1="420" y1="126" x2="420" y2="150" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="420" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.312;0.382;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.312;0.382;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="420" cy="160" r="7.5" fill="#03121a" stroke="#22d3ee" stroke-width="2.5"/><circle cx="420" cy="160" r="3" fill="#67e8f9"/>
+<text x="420" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">2026</text>
+<text x="420" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">Thesis on speech and AI</text>
+<text x="420" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">Mixture-of-Experts model</text>
+<line x1="580" y1="170" x2="580" y2="194" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="580" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.468;0.538;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.468;0.538;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="580" cy="160" r="7.5" fill="#03121a" stroke="#22d3ee" stroke-width="2.5"/><circle cx="580" cy="160" r="3" fill="#67e8f9"/>
+<text x="580" y="212" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">SEPT 2026</text>
+<text x="580" y="236" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">Graduated, BSc CSE</text>
+<text x="580" y="256" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">BRAC University</text>
+<line x1="740" y1="126" x2="740" y2="150" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="740" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.624;0.694;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.624;0.694;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="740" cy="160" r="7.5" fill="#03121a" stroke="#22d3ee" stroke-width="2.5"/><circle cx="740" cy="160" r="3" fill="#67e8f9"/>
+<text x="740" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">SEPT 2026</text>
+<text x="740" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">UTokyo GCI World</text>
+<text x="740" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">Data science and AI program</text>
+<line x1="900" y1="170" x2="900" y2="194" stroke="#22d3ee" stroke-opacity=".35" stroke-dasharray="3 4"/>
+<circle cx="900" cy="160" r="8" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="r" values="8;8;22;22" keyTimes="0;0.780;0.850;1" dur="10s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0;.9;0;0" keyTimes="0;0.780;0.850;1" dur="10s" repeatCount="indefinite"/></circle><circle cx="900" cy="160" r="9" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="9;20" dur="1.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="900" cy="160" r="8" fill="#22d3ee"/><circle cx="900" cy="160" r="3.5" fill="#e0fbff"/>
+<text x="900" y="212" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="600" fill="#22d3ee" letter-spacing="1">NOV 2026 · NOW</text>
+<text x="900" y="236" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e0fbff">AI / Full-Stack Intern</text>
+<text x="900" y="256" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7dd3fc">SR Aurora Tech</text>
+<circle r="5.5" fill="#e0fbff" filter="url(#glow)">
+  <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.78;1" calcMode="linear" path="M100 160 q80 -5 160 0 t160 0 t160 0 t160 0 t160 0"/></circle>
+</svg>
