@@ -1,12 +1,10 @@
-<a href="https://atahar-shihab-portfolio.vercel.app"><img src="assets/liquid.svg" width="100%" alt="Atahar Shihab written in rippling water with a reflection" /></a>
-
-<img src="assets/lq-numbers.svg" width="100%" alt="18 projects built, 14 live on the web, 3 products at work, 2 hardware builds" />
-
-<img src="assets/lq-sec-about.svg" width="100%" alt="About me" />
+<a href="https://atahar-shihab-portfolio.vercel.app"><img src="assets/hx-hero.svg" width="100%" alt="A neural network fires into rippling water under Atahar Shihab's name" /></a>
 
 <table>
 <tr>
 <td width="58%" valign="top">
+
+### About me
 
 I'm a full-stack and AI engineer. I build web apps with **Next.js**, **TypeScript** and **Node.js**, and I like wiring **LLMs** and **machine learning** into products people actually use.
 
@@ -29,7 +27,9 @@ Outside work I build full-stack apps, an LLM gateway, and small robots and IoT s
 </tr>
 </table>
 
-<img src="assets/lq-sec-work.svg" width="100%" alt="Experience" />
+<img src="assets/hx-divider.svg" width="100%" alt="" />
+
+## Experience
 
 **AI / Full-Stack Developer Intern** at **SR Aurora Tech** · Nov 2026 to present · Remote
 
@@ -43,22 +43,56 @@ I work in a small engineering team across three Next.js products. I pick up tick
 
 <code>Next.js</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Git</code> <code>Postman</code>
 
-<img src="assets/lq-sec-projects.svg" width="100%" alt="Featured projects" />
+<img src="assets/hx-divider.svg" width="100%" alt="" />
+
+## Featured projects
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/Atahar-Shihab/Aegisophon"><img src="assets/lq-card-aegis.svg" width="100%" alt="AegisGateway: One API in front of Gemini, Claude and OpenAI, with circuit-breaker failover, cheaper-model routing and a semantic cache." /></a></td>
-<td width="50%"><a href="https://atahar-shihab-portfolio.vercel.app/project/thesis-moe"><img src="assets/lq-card-thesis.svg" width="100%" alt="MoE Dementia Detection: My thesis: a Mixture-of-Experts model that combines text and audio experts to detect dementia from speech, explained with SHAP and LIME." /></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/Atahar-Shihab/Aegisophon"><img src="assets/shot-aegis.webp" width="100%" alt="AegisGateway screenshot" /></a>
+<br><b><a href="https://github.com/Atahar-Shihab/Aegisophon">AegisGateway</a></b><br>
+<sub>One API in front of Gemini, Claude and OpenAI, with circuit-breaker failover, cheaper-model routing and a semantic cache.</sub><br>
+<code>TypeScript</code> <code>Next.js 14</code> <code>Docker</code> <code>Vitest</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://prompt-hive-client.vercel.app"><img src="assets/shot-prompthive.webp" width="100%" alt="PromptHive screenshot" /></a>
+<br><b><a href="https://prompt-hive-client.vercel.app">PromptHive</a></b><br>
+<sub>A marketplace for AI prompts: search, paid unlocks with Stripe, creator and admin dashboards.</sub><br>
+<code>Next.js</code> <code>Express</code> <code>MongoDB</code> <code>Stripe</code>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://prompt-hive-client.vercel.app"><img src="assets/lq-card-prompthive.svg" width="100%" alt="PromptHive: A marketplace for AI prompts: search, paid unlocks with Stripe, creator and admin dashboards." /></a></td>
-<td width="50%"><a href="https://tool-nest-client.vercel.app"><img src="assets/lq-card-toolnest.svg" width="100%" alt="ToolNest: A directory for finding and comparing AI tools, with ratings, reviews, submissions and a Pro membership." /></a></td>
+<td width="50%" valign="top">
+<a href="https://tool-nest-client.vercel.app"><img src="assets/shot-toolnest.webp" width="100%" alt="ToolNest screenshot" /></a>
+<br><b><a href="https://tool-nest-client.vercel.app">ToolNest</a></b><br>
+<sub>A directory for finding and comparing AI tools, with ratings, reviews, submissions and a Pro membership.</sub><br>
+<code>Next.js 16</code> <code>TypeScript</code> <code>Express</code> <code>MongoDB</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://career-connect-client-theta.vercel.app"><img src="assets/shot-careerconnect.webp" width="100%" alt="CareerConnect BD screenshot" /></a>
+<br><b><a href="https://career-connect-client-theta.vercel.app">CareerConnect BD</a></b><br>
+<sub>Campus hiring for students in Bangladesh: Gemini matches students to jobs, drafts cover letters and reads resumes.</sub><br>
+<code>Next.js 14</code> <code>TypeScript</code> <code>MongoDB</code> <code>Gemini</code>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://career-connect-client-theta.vercel.app"><img src="assets/lq-card-careerconnect.svg" width="100%" alt="CareerConnect BD: Campus hiring for students in Bangladesh: Gemini matches students to jobs, drafts cover letters and reads resumes." /></a></td>
-<td width="50%"><a href="https://github.com/Atahar-Shihab/TrackAlert-Vision"><img src="assets/lq-card-trackalert.svg" width="100%" alt="TrackAlert Vision: An indoor patrol robot that follows lines, senses gas, smoke, flame and motion, and sends photos to Telegram." /></a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/Atahar-Shihab/TrackAlert-Vision"><img src="assets/shot-trackalert.webp" width="100%" alt="TrackAlert Vision screenshot" /></a>
+<br><b><a href="https://github.com/Atahar-Shihab/TrackAlert-Vision">TrackAlert Vision</a></b><br>
+<sub>An indoor patrol robot that follows lines, senses gas, smoke, flame and motion, and sends photos to Telegram.</sub><br>
+<code>C++</code> <code>ESP32-CAM</code> <code>Telegram API</code> <code>MPU6050</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://dhaka-tesla-pool-project.vercel.app"><img src="assets/shot-tesla.webp" width="100%" alt="Dhaka Tesla Pool screenshot" /></a>
+<br><b><a href="https://dhaka-tesla-pool-project.vercel.app">Dhaka Tesla Pool</a></b><br>
+<sub>EV ride-pooling for Dhaka: shared rides, fair fare splits and seats that can't be double-booked.</sub><br>
+<code>React</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code>
+</td>
 </tr>
 </table>
+
+> **Research: dementia detection from speech.** For my BSc thesis I built a four-expert Mixture-of-Experts model that combines what people say (DistilBERT and linguistic features) with how they say it (MFCCs and wav2vec2), and explains each prediction with SHAP and LIME. [Read the case study](https://atahar-shihab-portfolio.vercel.app/project/thesis-moe)
 
 <details>
 <summary><b>12 more projects</b></summary>
@@ -81,7 +115,9 @@ I work in a small engineering team across three Next.js products. I pick up tick
 
 </details>
 
-<img src="assets/lq-sec-stack.svg" width="100%" alt="Tech stack" />
+<img src="assets/hx-divider.svg" width="100%" alt="" />
+
+## Tech stack
 
 <table>
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" alt="TypeScript, JavaScript, Python, C++, HTML, CSS" /></td></tr>
@@ -91,11 +127,21 @@ I work in a small engineering team across three Next.js products. I pick up tick
 <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,postman,figma,arduino&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Vercel, Postman, Figma, Arduino" /></td></tr>
 </table>
 
-<img src="assets/lq-sec-journey.svg" width="100%" alt="Journey" />
+<img src="assets/hx-divider.svg" width="100%" alt="" />
 
-<img src="assets/lq-journey.svg" width="100%" alt="Journey: started CSE at BRAC University in 2022, Duke of Edinburgh's Bronze in 2023, thesis in 2026, graduated and joined UTokyo GCI World in September 2026, AI / Full-Stack Intern at SR Aurora Tech since November 2026" />
+## Education and learning
 
-<img src="assets/lq-sec-activity.svg" width="100%" alt="GitHub activity" />
+| What | Where and when |
+| :-- | :-- |
+| **BSc in Computer Science and Engineering** | BRAC University · 2022 to 2026 |
+| **GCI World 2026: data science and AI** | The University of Tokyo, Matsuo-Iwasawa Lab · Sept to Dec 2026 |
+| **AI-Driven Data Analytics track** | Ostad · in progress |
+| **Complete Web Development Bootcamp** | Programming Hero · Batch 13 |
+| **Duke of Edinburgh's International Award** | Bronze · 2023 |
+
+<img src="assets/hx-divider.svg" width="100%" alt="" />
+
+## GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Atahar-Shihab&background=03161F&border=0E4553&stroke=0E4553&ring=22D3EE&fire=67E8F9&currStreakNum=E0FBFF&currStreakLabel=22D3EE&sideNums=E0FBFF&sideLabels=7DD3FC&dates=7DD3FC&border_radius=18" alt="GitHub contribution streak" />
@@ -113,4 +159,4 @@ I work in a small engineering team across three Next.js products. I pick up tick
   <a href="https://atahar-shihab-portfolio.vercel.app/Atahar_Shihab_Resume.pdf"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 </p>
 
-<a href="https://atahar-shihab-portfolio.vercel.app"><img src="assets/lq-footer.svg" width="100%" alt="Thanks for stopping by" /></a>
+<a href="https://atahar-shihab-portfolio.vercel.app"><img src="assets/hx-footer.svg" width="100%" alt="Thanks for stopping by" /></a>
