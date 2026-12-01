@@ -5,12 +5,12 @@
 <div align="center">
 
   <!-- Dynamic Waving Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=9,18,36,49&height=220&section=header&text=Atahar%20Shihab&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Integrator%20%7C%20Creative%20Builder&descFontSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=9,18,36,49&height=220&section=header&text=Atahar%20Shihab&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer%20%7C%20AI%20%2F%20Full-Stack%20Intern%20%40%20SR%20Aurora%20Tech&descFontSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
 
   <!-- Dynamic Animated Typing Subtitle -->
   <p align="center">
     <a href="https://github.com/Atahar-Shihab">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Full-Stack+Architect+(Next.js+15+%7C+TypeScript+%7C+Node.js);Generative+AI+%26+LLM+Pipelines+(Gemini+API+%7C+PyTorch);Building+Production-Ready+SaaS+%26+Cloud+Platforms;Crafting+Fluid+Interactive+UIs+with+GSAP+%26+Tailwind" alt="Typing SVG Banner" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=Full-Stack+%26+AI+Engineer+(Next.js+%7C+TypeScript+%7C+Node.js);AI+%2F+Full-Stack+Intern+%40+SR+Aurora+Tech;LLM+Integrations+%26+Applied+ML+(Gemini+%7C+PyTorch);Crafting+Fluid+Interactive+UIs+with+GSAP+%26+Tailwind" alt="Typing SVG Banner" />
     </a>
   </p>
 
@@ -34,6 +34,8 @@
 interface Developer {
   name: string;
   role: string;
+  currently: string;
+  education: string;
   location: string;
   credentials: string;
   specialties: string[];
@@ -42,20 +44,33 @@ interface Developer {
 
 const AtaharShihab: Developer = {
   name: "Atahar Shihab",
-  role: "Full-Stack Software Engineer & AI System Builder",
+  role: "Full-Stack & AI Engineer",
+  currently: "AI / Full-Stack Developer Intern @ SR Aurora Tech (Nov 2026 - present)",
+  education: "BSc CSE, BRAC University (2026) • Thesis: Mixture-of-Experts dementia detection from speech",
   location: "Dhaka, Bangladesh",
-  credentials: "GitHub Pro • 50+ Merged PRs • 40+ Repositories • 1,300+ Contributions",
+  credentials: "GitHub Pro • 50+ Merged PRs • 40+ Repositories • 1,400+ Contributions",
   specialties: [
     "Full-Stack TypeScript & Next.js 15 (App Router, Server Actions)",
     "Backend Architectures with Express, Prisma ORM, MongoDB & PostgreSQL",
     "Containerization & Microservices with Docker & Docker Compose",
     "Generative AI Workflows (Gemini API & LLM Function-Calling)",
+    "Multimodal ML with PyTorch & Hugging Face (DistilBERT, wav2vec2, SHAP/LIME)",
     "Deep Neural Modeling with PyTorch & Unsupervised Music Synthesis",
     "Fluid Micro-Interactions with GSAP & Framer Motion"
   ],
   mindset: "Architect cleanly, ship reliably, and build with purpose."
 };
 ```
+
+---
+
+### 💼 Experience
+
+**AI / Full-Stack Developer Intern** · [SR Aurora Tech](https://atahar-shihab-portfolio.vercel.app/#experience) · Remote · Nov 2026 - present
+
+- **Foresight Nexus** (Next.js 16, TypeScript): made learner, mentor and director dashboards responsive; merged a call-to-action repeated on 12 pages into one reusable component; added 404 and maintenance pages.
+- **SR Aurora LMS** (multi-tenant SaaS, Next.js 14): refined the UI for every user role and fixed small-screen layouts.
+- **SR Aurora website** (Next.js): redesigned the homepage, About and service pages.
 
 ---
 
@@ -98,7 +113,7 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
 
 <br/>
 
-#### 🌐 1. Full-Stack SaaS & Production Systems
+#### 🌐 1. Full-Stack Web Applications
 *End-to-end applications featuring containerization, relational/NoSQL databases, authentication, and secure billing.*
 
 <table>
@@ -143,7 +158,7 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
     <td width="50%" valign="top">
       <h3>🚗 <a href="https://github.com/Atahar-Shihab/Dhaka-Tesla-Pool_Project">Dhaka Tesla Pool</a></h3>
       <p><b>Electric Ride-Pooling Platform & Dockerized Monorepo</b></p>
-      <p>Production MVP ride-pooling app for electric vehicles featuring zone routing, fare splitting, JWT authentication, and full Docker containerization.</p>
+      <p>Ride-pooling app for electric vehicles with zone routing, fare splitting, JWT authentication, and Docker containerization.</p>
       <p>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
         <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
@@ -157,8 +172,8 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/Atahar-Shihab/ToolNest_Client">ToolNest</a></h3>
-      <p><b>Developer Utilities & Subscription Marketplace</b></p>
-      <p>Subscription-based platform for developer productivity tools featuring OAuth login, multi-tier checkout, and authenticated API management.</p>
+      <p><b>AI Tools Directory & Pro Memberships</b></p>
+      <p>SEO-friendly directory of AI tools with community ratings, Google OAuth + JWT sign-in, Stripe Pro memberships, and a Recharts admin dashboard.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
@@ -184,7 +199,7 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
     <td width="50%" valign="top">
       <h3>🏢 <a href="https://github.com/Atahar-Shihab/ByteSpace_Assessment">ByteSpace Platform</a></h3>
       <p><b>Modern Component Architecture & Fluid Micro-Interactions</b></p>
-      <p>High-performance production assessment showcasing modular TypeScript components, responsive layouts, and fluid Framer Motion transitions.</p>
+      <p>Frontend assessment for Doin Tech Limited: modular TypeScript components built from a Figma design, responsive layouts, and Framer Motion transitions.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
@@ -245,15 +260,15 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
 <br/>
 
 #### 🔬 3. AI, Deep Learning & Systems Research
-*Academic and experimental projects exploring multi-tenant semantic routers, unsupervised neural networks, MIDI synthesis, and computer graphics.*
+*Academic and experimental projects exploring LLM gateways, unsupervised neural networks, MIDI synthesis, and computer graphics.*
 
 <table>
   <!-- Row 1: AegisGateway (AI Systems) & Neural Music Generator (Audio AI) -->
   <tr>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/Atahar-Shihab/Aegisophon">AegisGateway (Aegisophon)</a></h3>
-      <p><b>Enterprise AI Semantic Router & Circuit-Breaker Mesh</b></p>
-      <p>High-resilience gateway platform featuring sub-5ms semantic LLM routing, in-memory finite state machine circuit breaker, and real-time chaos testing.</p>
+      <p><b>Multi-Provider LLM Gateway & Circuit Breaker</b></p>
+      <p>Gateway that serves Gemini, Claude and OpenAI behind one API, with circuit-breaker failover, a prompt-complexity router, semantic caching, and live latency telemetry.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=next.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -345,7 +360,7 @@ Categorized showcase highlighting real-world engineering across **Full-Stack Sys
 
 | Status | Domain / Technology | Focus & Production Objective |
 | :--- | :--- | :--- |
-| 🚀 **In Production** | **Next.js 15 & Full-Stack TypeScript** | Deploying reactive SaaS applications with Server Actions & Tailwind |
+| 🚀 **Shipping** | **Next.js & Full-Stack TypeScript** | Building responsive, role-based web apps at SR Aurora Tech and in personal projects |
 | 🤖 **AI Exploration** | **Gemini & LLM Autonomous Agents** | Integrating function calling, multimodal prompt pipelines & embeddings |
 | 🔬 **Deep Learning** | **PyTorch & Audio Processing** | Researching unsupervised sequence generation and musical neural synthesis |
 | 🔒 **Security & Auth** | **Modern Authentication & Billing** | Implementing Better-Auth, OAuth 2.0, JWT, and Stripe checkout pipelines |
